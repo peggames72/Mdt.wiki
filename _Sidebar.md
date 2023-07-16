@@ -1,2 +1,2 @@
-*[Home](home)
-* > [Help](help)
+*[Home](Home)
+* > [Help](Help)
